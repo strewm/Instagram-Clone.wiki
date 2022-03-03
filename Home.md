@@ -8,7 +8,7 @@ List of features needed for the minimum viable product (MVP)
 ## [User Stories](https://github.com/jinnie96/Instagram-Clone/wiki/User-Stories)
 List of user stories for each feature
 
-## [Database Schema](https://github.com/jinnie96/Instagram-Clone/wiki/Database-Schema)
+## [Database Schema](https://github.com/strewm/Instagram-Clone/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
 ## [API Documentation](https://github.com/strewm/Instagram-Clone/wiki/API-Documentation)
