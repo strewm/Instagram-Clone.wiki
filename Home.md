@@ -5,7 +5,7 @@ This project is a semi-clone of the web-application version of [Instagram](https
 ## [Feature List](https://github.com/strewm/Instagram-Clone/wiki/Feature-List-(MVPs))
 List of features needed for the minimum viable product (MVP)
 
-## [User Stories](https://github.com/jinnie96/Instagram-Clone/wiki/User-Stories)
+## [User Stories](https://github.com/strewm/Instagram-Clone/wiki/User-Stories)
 List of user stories for each feature
 
 ## [Database Schema](https://github.com/strewm/Instagram-Clone/wiki/Database-Schema)
