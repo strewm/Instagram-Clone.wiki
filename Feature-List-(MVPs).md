@@ -1,5 +1,3 @@
-# MVP List
-
 ## 1. New Account creation, log in, log out
 * Users can create an account
 * Users can log in and log out
