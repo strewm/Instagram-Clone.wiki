@@ -17,5 +17,5 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Frontend Routes](https://github.com/jinnie96/Instagram-Clone/wiki/Frontend-Routes)
 Routes that return a HTML page that users can interact with
 
-## [Component List](https://github.com/jinnie96/Instagram-Clone/wiki/Component-List)
+## [Component List](https://github.com/strewm/Instagram-Clone/wiki/Component-List)
 List of components for application
